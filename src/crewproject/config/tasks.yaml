@@ -1,0 +1,16 @@
+resumebuilder_task:
+  description: >
+    Create a professional resume draft for the given topic {topic}.
+    Include suitable sections such as profile summary, skills, education,
+    experience, and projects. The current year is {current_year}.
+  expected_output: >
+    A well-structured professional resume draft.
+  agent: resumebuilder
+
+resumereviewandreconstruct_task:
+  description: >
+    Review the generated resume draft and improve its clarity, wording,
+    structure, and professionalism. Make it suitable for job applications.
+  expected_output: >
+    A polished and improved final resume.
+  agent: resumereviewandreconstruct
